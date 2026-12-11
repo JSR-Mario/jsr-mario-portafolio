@@ -1,4 +1,4 @@
-%-----------------------------------------------------------------------------------------------------------------------------------------------%
+% ==============================================================================
 %	The MIT License (MIT)
 %
 %	Copyright (c) 2021 Jitin Nair
@@ -17,25 +17,25 @@
 %	LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 %	OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 %	THE SOFTWARE.
-%-----------------------------------------------------------------------------------------------------------------------------------------------%
+% ==============================================================================
 
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 %	DOCUMENT DEFINITION
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 \documentclass[a4paper,10pt]{article}
 
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 %	PACKAGES
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 \usepackage{url}
 \usepackage{parskip}
-\setlength{\parskip}{2.5pt}
+\setlength{\parskip}{4pt}
 
 % Formatting
 \RequirePackage{color}
 \RequirePackage{graphicx}
 \usepackage[usenames,dvipsnames]{xcolor}
-\usepackage[top=0.38in,bottom=0.38in,left=0.48in,right=0.48in]{geometry}
+\usepackage[top=0.45in,bottom=0.45in,left=0.5in,right=0.5in]{geometry}
 
 % Tables and lists
 \usepackage{tabularx}
@@ -50,12 +50,7 @@
 \usepackage{multicol}
 \usepackage{multirow}
 \titleformat{\section}{\large\scshape\raggedright}{}{0em}{}[\titlerule]
-\titlespacing{\section}{0pt}{5pt}{3pt}
-
-% Publications support (uncomment if Publications section is enabled)
-% \usepackage[style=authoryear,sorting=ynt, maxbibnames=2]{biblatex}
-% \addbibresource{citations.bib}
-% \setlength\bibitemsep{1em}
+\titlespacing{\section}{0pt}{8.5pt}{4.5pt}
 
 % Hyperlinks
 \usepackage[unicode, draft=false]{hyperref}
@@ -77,81 +72,81 @@
 \newenvironment{joblong}[2]
     {
     \begin{tabularx}{\linewidth}{@{}l X r@{}}
-    \textbf{#1} & \hfill & #2 \\[1.5pt]
+    \textbf{#1} & \hfill & #2 \\[2.5pt]
     \end{tabularx}
     \begin{minipage}[t]{\linewidth}
-    \begin{itemize}[nosep, leftmargin=1.1em, itemsep=1.5pt, topsep=0pt]
+    \begin{itemize}[nosep, leftmargin=1.1em, itemsep=2.5pt, topsep=0pt]
     }
     {
     \end{itemize}
     \end{minipage}
     }
 
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 %	BEGIN DOCUMENT
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 \begin{document}
 
 \pagestyle{empty}
 
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 %	HEADER
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 \begin{tabularx}{\linewidth}{@{} C @{}}
-\Huge{Juan Mario Sosa Romo} \\[6pt]
-\raisebox{-0.05\height}{\faIcon{map-marker-alt}}\ Mexico City, Mexico \ $|$ \
+\Huge{Juan Mario Sosa Romo} \\[6.5pt]
+{\small
 \href{tel:+525588063764}{\raisebox{-0.05\height}{\faIcon{phone-alt}}\ +52 55 8806 3764} \ $|$ \
-\href{mailto:juan.mario.sosa.p@gmail.com}{\raisebox{-0.05\height}\faEnvelope\ juan.mario.sosa.p@gmail.com} \\[3pt]
+\href{mailto:juan.mario.sosa.p@gmail.com}{\raisebox{-0.05\height}\faEnvelope\ juan.mario.sosa.p@gmail.com} \ $|$ \
 \href{https://github.com/JSR-Mario}{\raisebox{-0.05\height}\faGithub\ JSR-Mario} \ $|$ \
 \href{https://www.linkedin.com/in/juan-sosa-997405294/}{\raisebox{-0.05\height}\faLinkedin\ Juan (Mario) Sosa} \ $|$ \
-\href{https://jsr-mario.com/}{\raisebox{-0.05\height}\faGlobe\ jsr-mario.com} \\
+\href{https://jsr-mario.com/}{\raisebox{-0.05\height}\faGlobe\ jsr-mario.com}} \\
 \end{tabularx}
-\vspace{-0.35cm}
+\vspace{-0.25cm}
 
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 %	SUMMARY
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 \section{Summary}
-Systems Reliability Engineer and Computer Science graduate (U.N.A.M., 9.75/10 GPA) experienced in live enterprise incident troubleshooting (P1--P4), root cause analysis, distributed systems, Linux administration, and relational/NoSQL databases. Bilingual communicator (English C1 -- IELTS 7.5; Native Spanish) based in Mexico City.
+Systems Reliability Engineer and Computer Science graduate (U.N.A.M., 9.75/10 GPA) experienced in live enterprise incident troubleshooting (P1-P4), root cause analysis, distributed systems, Linux administration, and relational/NoSQL databases. Bilingual communicator (English C1, IELTS 7.5; Native Spanish) based in Mexico City.
 
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 %	SKILLS
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 \section{Skills}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-\textbf{Systems, Cloud \& Networking:} & Linux (RHEL, Debian), Distributed Systems (Nutanix AOS, Kubernetes), AHV, Docker, AWS (S3, Lightsail), Azure (NC2), IBM Cloud, Networking (VPCs, Firewalls, Caddy/Nginx, Cloudflare Zero Trust) \\[2pt]
-\textbf{Databases \& Observability:} & PostgreSQL (ER Modeling, Schema Normalization, S3 Backup \& Recovery), Redis (L2 Caching), SQL, MongoDB (Foundational), Prometheus, Grafana, Loki \\[2pt]
-\textbf{Diagnostics \& Automation:} & Deep Log Analysis, Root Cause Analysis (RCA), Live Troubleshooting, \texttt{Bash}, \texttt{awk}, \texttt{kubectl}, Python Scripting \\[2pt]
-\textbf{Languages \& Architecture:} & Java (Spring Boot), Python, TypeScript (Angular), Elixir, Microservices, RESTful APIs, CI/CD (GitHub Actions)
+\textbf{Systems \& Cloud:} & Linux, Nutanix (AOS, AHV), Kubernetes, Docker, AWS, IBM Cloud, Networking \\[2.5pt]
+\textbf{Data \& Observability:} & PostgreSQL, Redis, SQL, MongoDB, S3 Backup \& Recovery, Prometheus, Grafana, Loki \\[2.5pt]
+\textbf{Diagnostics \& Tooling:} & Live Troubleshooting, Root Cause Analysis (RCA), Log Analysis, \texttt{Bash}, \texttt{awk}, \texttt{kubectl}
 \end{tabularx}
 
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 %	WORK EXPERIENCE
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 \section{Work Experience}
 
-\begin{joblong}{Systems Reliability Engineer @ Nutanix}{Feb 2026 -- Present}
-\item Led live troubleshooting calls and authored post-incident Root Cause Analyses (RCAs) across daily P1--P4 enterprise cases on 3- to 30+-node distributed clusters, sustaining 99\% SLA compliance and 99\% CSAT/NPS.
-\item Diagnosed complex production issues spanning distributed storage (Nutanix AOS), virtualization (AHV), control-plane services (Prism Central), Kubernetes (NC2 on Azure), networking, and server hardware.
-\item Performed deep multi-node log analysis and built custom \texttt{Bash}, \texttt{awk}, and \texttt{kubectl} diagnostic scripts---including automated 24-hour alert-monitoring loggers---to isolate intermittent faults and accelerate recovery.
-\item Participated in on-call rotations, cross-team technical huddles, and technical/stakeholder escalations, partnering with engineering teams and cloud partners (Azure, AWS, VMware) to deliver long-term architectural solutions.
+\begin{joblong}{Systems Reliability Engineer @ Nutanix}{Feb 2026 - Present}
+\item Led live troubleshooting calls and authored post-incident Root Cause Analyses (RCAs) across daily P1-P4 enterprise cases on 3- to 30+-node distributed clusters, sustaining 99\% SLA compliance and 99\% CSAT/NPS.
+\item Diagnosed complex production issues spanning distributed storage (Nutanix AOS), virtualization (AHV), control-plane services (Prism Central), Kubernetes, networking, and server hardware.
+\item Performed deep multi-node log analysis and built custom \texttt{Bash}, \texttt{awk}, and \texttt{kubectl} diagnostic scripts, including automated 24-hour alert-monitoring loggers, to isolate intermittent faults and accelerate recovery.
+\item Participated in on-call rotations, cross-team technical huddles, and technical/stakeholder escalations, partnering with engineering teams and technology partners (Broadcom, HP, Dell) to deliver long-term infrastructure solutions.
+\item Fostered team collaboration through live swarm support channels and in-person peer troubleshooting, and mentored a newly onboarded engineer from initial ramp-up to full operational readiness.
 \end{joblong}
 
-\begin{joblong}{Technical Support Professional Intern @ IBM Cloud}{Mar 2025 -- Feb 2026}
+\begin{joblong}{Technical Support Professional Intern @ IBM Cloud}{Mar 2025 - Feb 2026}
 \item Provisioned IBM Cloud infrastructure (VPCs, VSIs) and coordinated incident response via ServiceNow for enterprise accounts, maintaining SLA compliance and delivering clear technical updates to stakeholders.
 \item Automated monthly operational data extraction workflows from Cognos using Python (browser/RPA automation) and Power BI, reducing manual reporting toil by 90\%.
 \end{joblong}
 
-\begin{joblong}{Teaching Assistant -- Programming Languages @ UNAM}{Jul 2025 -- May 2026}
+\begin{joblong}{Teaching Assistant, Programming Languages @ UNAM}{Jul 2025 - May 2026}
 \item Engineered an automated assessment pipeline via Google Apps Script, dynamically generating 18 quizzes from PDF course materials and aggregating performance metrics for 50 students, saving 40+ hours of manual work.
 \end{joblong}
 
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 %	PROJECTS
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 \section{Projects}
 
-\begin{joblong}{Cloud-Native Microservices \& Linux Platform $|$ \textnormal{\small \href{https://app.jsr-mario.com}{app.jsr-mario.com}}}{Jul 2026 -- Dec 2026}
+\begin{joblong}{Cloud-Native Microservices \& Linux Platform $|$ \textnormal{\small \href{https://app.jsr-mario.com}{app.jsr-mario.com}}}{Jul 2026 - Dec 2026}
 \item Architected a containerized microservices platform (Java 21, Spring Boot, Angular, PostgreSQL 16, Redis 7) featuring normalized multi-schema relational design (ER modeling through testing), API Gateway rate limiting, and L2 caching.
 \item Executed a zero-data-loss Linux server migration (RHEL to Debian 12) with isolated dev/prod environments, Caddy reverse proxy, Cloudflare Zero Trust tunnels, self-hosted GitHub Actions CI/CD runners, automated PostgreSQL backup/recovery on AWS S3, and centralized observability (Prometheus, Grafana, Loki).
 \end{joblong}
@@ -160,26 +155,25 @@ Systems Reliability Engineer and Computer Science graduate (U.N.A.M., 9.75/10 GP
 \item Developed a Byzantine fault-tolerant consensus simulation leveraging Elixir's actor model to coordinate concurrent inter-process communication and fault-resilient state replication across distributed network nodes.
 \end{joblong}
 
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 %	EDUCATION
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 \section{Education}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-Aug 2022 -- Jun 2026 & Bachelor's Degree in Computer Science (Graduated) at \textbf{U.N.A.M.} \hfill GPA: 9.75/10 \\[2pt]
-Aug 2021 -- Jun 2022 & Computer Technician Diploma at \textbf{U.N.A.M.} \hfill GPA: 9.9/10
+Aug 2022 - Jun 2026 & Bachelor's Degree in Computer Science (Graduated) at \textbf{U.N.A.M.} \hfill GPA: 9.75/10 \\[2.5pt]
+Aug 2021 - Jun 2022 & Computer Technician Diploma at \textbf{U.N.A.M.} \hfill GPA: 9.9/10
 \end{tabularx}
 
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 %	CERTIFICATIONS
-%----------------------------------------------------------------------------------------
+% ==============================================================================
 \section{Certifications}
 \begin{tabularx}{\linewidth}{@{}X r@{}}
-Nutanix Support Specialist (NSS) & Dec 2026 \\
-Nutanix Certified Master - Multicloud Infrastructure (NCM-MCI) 6.10 & Aug 2026 \\
-IELTS - English Proficiency (Overall Band 7.5 - C1) & Aug 2026 \\
-Data Science and Machine Learning: Making Data-Driven Decisions $|$ MIT IDSS & Mar 2026 \\
-IBM Cloud Professional Architect Concepts V2 & May 2025 \\
-Scrum Fundamentals Certified & Jun 2026
+Nutanix Support Specialist (NSS) & Dec 2026 \\[1.5pt]
+Nutanix Certified Master - Multicloud Infrastructure (NCM-MCI) 6.10 & Aug 2026 \\[1.5pt]
+IELTS - English Proficiency (Overall Band 7.5 - C1) & Aug 2026 \\[1.5pt]
+Data Science and Machine Learning: Making Data-Driven Decisions $|$ MIT IDSS & Mar 2026 \\[1.5pt]
+IBM Cloud Professional Architect Concepts V2 & May 2025
 \end{tabularx}
 
 \end{document}
